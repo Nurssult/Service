@@ -38,3 +38,10 @@ build/
 
 ### Mac OS ###
 .DS_Store
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.tfplan
+crash.log
