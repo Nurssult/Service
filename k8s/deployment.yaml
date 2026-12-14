@@ -25,7 +25,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: app
-          image: ghcr.io/nurssult/service:2b356d360e188bf32b09bcc66461b55037a99f8d
+          image: ghcr.io/nurssult/service:a3144b9f57551805fccd90905f739f57e1121648
           ports:
             - name: http
               containerPort: 8080
